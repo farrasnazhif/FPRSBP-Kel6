@@ -1,0 +1,354 @@
+// MATCH (n) DETACH DELETE n;
+
+CREATE CONSTRAINT class_name IF NOT EXISTS FOR (c:Class) REQUIRE c.name IS UNIQUE;
+CREATE CONSTRAINT individual_name IF NOT EXISTS FOR (i:Individual) REQUIRE i.name IS UNIQUE;
+
+//class & hierarki
+UNWIND [
+  {name: 'Track', parent: '', kind: 'root', keterangan: 'lagu'},
+  {name: 'PopTrack', parent: 'Track', kind: 'genre', keterangan: 'genre'},
+  {name: 'RockTrack', parent: 'Track', kind: 'genre', keterangan: 'genre'},
+  {name: 'AlternativeRockTrack', parent: 'RockTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'HipHopTrack', parent: 'Track', kind: 'genre', keterangan: 'genre'},
+  {name: 'TrapTrack', parent: 'HipHopTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'DrillTrack', parent: 'HipHopTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'LatinTrack', parent: 'Track', kind: 'genre', keterangan: 'genre'},
+  {name: 'ReggaetonTrack', parent: 'LatinTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'ElectronicTrack', parent: 'Track', kind: 'genre', keterangan: 'genre'},
+  {name: 'TechnoTrack', parent: 'ElectronicTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'HouseTrack', parent: 'ElectronicTrack', kind: 'subgenre', keterangan: 'subgenre (tingkat perantara)'},
+  {name: 'DeepHouseTrack', parent: 'HouseTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'AfroHouseTrack', parent: 'HouseTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'TropicalHouseTrack', parent: 'HouseTrack', kind: 'subgenre', keterangan: 'subgenre'},
+  {name: 'AmbientTrack', parent: 'Track', kind: 'genre', keterangan: 'genre; default: tenang (energy < 0.40)'},
+  {name: 'DanceableTrack', parent: 'Track', kind: 'defined', keterangan: 'defined: danceability >= 0.70'},
+  {name: 'HitTrack', parent: 'Track', kind: 'defined', keterangan: 'defined: trackPopularity >= 80'},
+  {name: 'CalmTrack', parent: 'Track', kind: 'defined', keterangan: 'defined: energy < 0.40'},
+  {name: 'CollaborationTrack', parent: 'Track', kind: 'defined', keterangan: 'defined: performedBy min 2 Artist'},
+  {name: 'Artist', parent: '', kind: 'root', keterangan: 'artis'},
+  {name: 'SoloArtist', parent: 'Artist', kind: 'type', keterangan: 'artis solo'},
+  {name: 'Group', parent: 'Artist', kind: 'type', keterangan: 'grup/band'},
+  {name: 'Album', parent: '', kind: 'root', keterangan: 'album'},
+  {name: 'Playlist', parent: '', kind: 'root', keterangan: 'playlist'},
+  {name: 'Place', parent: '', kind: 'root', keterangan: 'tempat'},
+  {name: 'City', parent: 'Place', kind: 'type', keterangan: 'kota'},
+  {name: 'Country', parent: 'Place', kind: 'type', keterangan: 'negara'},
+  {name: 'Continent', parent: 'Place', kind: 'type', keterangan: 'benua'}
+] AS row
+MERGE (c:Class {name: row.name})
+SET c.kind = row.kind, c.keterangan = row.keterangan
+WITH c, row WHERE row.parent <> ''
+MERGE (p:Class {name: row.parent})
+MERGE (c)-[:IS_A]->(p);
+
+MATCH (c:Class {name: 'AmbientTrack'})
+SET c.defaultMood = 'tenang', c.defaultMaxEnergy = 0.40;
+
+MATCH (c:Class {name: 'DanceableTrack'}) SET c.minDanceability = 0.70;
+MATCH (c:Class {name: 'HitTrack'})       SET c.minPopularity = 80;
+MATCH (c:Class {name: 'CalmTrack'})      SET c.maxEnergy = 0.40;
+MATCH (c:Class {name: 'CollaborationTrack'}) SET c.minArtists = 2;
+
+//Individual & instance_of
+UNWIND [
+  {name: 'ThisIsWhatYouCameFor', trackName: 'This Is What You Came For', trackPopularity: 77, danceability: 0.631, energy: 0.927, tempo: 123.962, acousticness: 0.199, instrumentalness: 0.119, releaseDate: '2016-04-29', classes: ["ElectronicTrack", "PopTrack"]},
+  {name: 'Summer', trackName: 'Summer', trackPopularity: 81, danceability: 0.596, energy: 0.856, tempo: 127.949, acousticness: 0.0211, instrumentalness: 0.0178, releaseDate: '2014-10-31', classes: ["PopTrack", "TechnoTrack"]},
+  {name: 'HoldMe', trackName: 'Hold Me', trackPopularity: 72, danceability: 0.762, energy: 0.942, tempo: 120.0, acousticness: 0.586, instrumentalness: 0.764, releaseDate: '2023-03-31', classes: ["DeepHouseTrack", "TropicalHouseTrack"]},
+  {name: 'LoveTheWayYouLie', trackName: 'Love The Way You Lie', trackPopularity: 83, danceability: 0.749, energy: 0.925, tempo: 86.989, acousticness: 0.241, instrumentalness: 0.0, releaseDate: '2010-06-18', classes: ["Track"]},
+  {name: 'Plus57', trackName: '+57', trackPopularity: 84, danceability: 0.848, energy: 0.712, tempo: 91.98, acousticness: 0.221, instrumentalness: 0.0, releaseDate: '2024-11-08', classes: ["PopTrack", "ReggaetonTrack"]},
+  {name: 'ConAltura', trackName: 'Con Altura', trackPopularity: 69, danceability: 0.882, energy: 0.689, tempo: 97.963, acousticness: 0.39, instrumentalness: 0.00325, releaseDate: '2019-03-28', classes: ["ReggaetonTrack"]},
+  {name: 'HighestInTheRoomRemix', trackName: 'HIGHEST IN THE ROOM (feat. ROSALÍA & Lil Baby) - REMIX', trackPopularity: 61, danceability: 0.559, energy: 0.491, tempo: 153.131, acousticness: 0.0567, instrumentalness: 0.0, releaseDate: '2019-12-27', classes: ["Track"]},
+  {name: 'YesIndeed', trackName: 'Yes Indeed', trackPopularity: 75, danceability: 0.963, energy: 0.346, tempo: 119.957, acousticness: 0.0355, instrumentalness: 0.0, releaseDate: '2018-05-18', classes: ["TrapTrack"]},
+  {name: 'BirdsOfAFeather', trackName: 'BIRDS OF A FEATHER', trackPopularity: 97, danceability: 0.747, energy: 0.507, tempo: 104.978, acousticness: 0.2, instrumentalness: 0.0608, releaseDate: '2024-05-17', classes: ["PopTrack"]},
+  {name: 'Wildflower', trackName: 'WILDFLOWER', trackPopularity: 93, danceability: 0.467, energy: 0.247, tempo: 148.101, acousticness: 0.612, instrumentalness: 0.000271, releaseDate: '2024-05-17', classes: ["PopTrack"]},
+  {name: 'WaitForU', trackName: 'WAIT FOR U (feat. Drake & Tems)', trackPopularity: 82, danceability: 0.463, energy: 0.642, tempo: 83.389, acousticness: 0.314, instrumentalness: 0.0, releaseDate: '2022-04-29', classes: ["AmbientTrack", "LatinTrack"]},
+  {name: 'Touches', trackName: 'Touches', trackPopularity: 72, danceability: 0.138, energy: 0.00161, tempo: 140.997, acousticness: 0.977, instrumentalness: 0.971, releaseDate: '2024-01-19', classes: ["AmbientTrack"]}
+] AS row
+MERGE (t:Individual {name: row.name})
+SET t.trackName = row.trackName, t.trackPopularity = row.trackPopularity,
+    t.danceability = row.danceability, t.energy = row.energy, t.tempo = row.tempo,
+    t.acousticness = row.acousticness, t.instrumentalness = row.instrumentalness,
+    t.releaseDate = date(row.releaseDate)
+WITH t, row
+UNWIND row.classes AS cls
+MATCH (c:Class {name: cls})
+MERGE (t)-[:INSTANCE_OF]->(c);
+
+UNWIND [
+  {name: 'ConAlturaAlbum', albumName: 'Con Altura'},
+  {name: 'HITMEHARDANDSOFTAlbum', albumName: 'HIT ME HARD AND SOFT'},
+  {name: 'HarderThanEverAlbum', albumName: 'Harder Than Ever'},
+  {name: 'HoldMeAlbum', albumName: 'Hold Me'},
+  {name: 'INEVERLIKEDYOUAlbum', albumName: 'I NEVER LIKED YOU'},
+  {name: 'JACKBOYSAlbum', albumName: 'JACKBOYS'},
+  {name: 'MotionAlbum', albumName: 'Motion'},
+  {name: 'Plus57Album', albumName: '+57'},
+  {name: 'RecoveryAlbum', albumName: 'Recovery'},
+  {name: 'ThisIsWhatYouCameForAlbum', albumName: 'This Is What You Came For'},
+  {name: 'TouchesAlbum', albumName: 'Touches'}
+] AS row
+MERGE (a:Individual {name: row.name})
+SET a.albumName = row.albumName
+WITH a
+MATCH (c:Class {name: 'Album'})
+MERGE (a)-[:INSTANCE_OF]->(c);
+
+UNWIND [
+  {name: 'BillieEilish', artistName: 'Billie Eilish', cls: 'SoloArtist'},
+  {name: 'Blessd', artistName: 'Blessd', cls: 'Artist'},
+  {name: 'CalvinHarris', artistName: 'Calvin Harris', cls: 'SoloArtist'},
+  {name: 'DFZM', artistName: 'DFZM', cls: 'Artist'},
+  {name: 'Drake', artistName: 'Drake', cls: 'SoloArtist'},
+  {name: 'ElGuincho', artistName: 'El Guincho', cls: 'Artist'},
+  {name: 'Eminem', artistName: 'Eminem', cls: 'SoloArtist'},
+  {name: 'Feid', artistName: 'Feid', cls: 'Artist'},
+  {name: 'Future', artistName: 'Future', cls: 'SoloArtist'},
+  {name: 'JBalvin', artistName: 'J Balvin', cls: 'SoloArtist'},
+  {name: 'KAROLG', artistName: 'KAROL G', cls: 'SoloArtist'},
+  {name: 'Lavern', artistName: 'Lavern', cls: 'Artist'},
+  {name: 'LilBaby', artistName: 'Lil Baby', cls: 'SoloArtist'},
+  {name: 'Maluma', artistName: 'Maluma', cls: 'Artist'},
+  {name: 'OvyOnTheDrums', artistName: 'Ovy On The Drums', cls: 'Artist'},
+  {name: 'ROSALIA', artistName: 'ROSALÍA', cls: 'SoloArtist'},
+  {name: 'Rihanna', artistName: 'Rihanna', cls: 'SoloArtist'},
+  {name: 'RyanCastro', artistName: 'Ryan Castro', cls: 'Artist'},
+  {name: 'SomnumMagnam', artistName: 'Somnum Magnam', cls: 'Artist'},
+  {name: 'Tems', artistName: 'Tems', cls: 'SoloArtist'},
+  {name: 'TravisScott', artistName: 'Travis Scott', cls: 'SoloArtist'}
+] AS row
+MERGE (a:Individual {name: row.name})
+SET a.artistName = row.artistName
+WITH a, row
+MATCH (c:Class {name: row.cls})
+MERGE (a)-[:INSTANCE_OF]->(c);
+
+UNWIND [
+  {name: 'AfroLatinParty', playlistName: 'Afro-Latin Party', playlistGenre: 'latin', playlistSubgenre: 'afro-latin'},
+  {name: 'AmbientChill', playlistName: 'Ambient Chill', playlistGenre: 'ambient', playlistSubgenre: 'chill'},
+  {name: 'DeepHouseRelax', playlistName: 'Deep House Relax', playlistGenre: 'electronic', playlistSubgenre: 'deep house'},
+  {name: 'EDMHits', playlistName: 'EDM Hits', playlistGenre: 'electronic', playlistSubgenre: 'modern'},
+  {name: 'MeditativeVibes', playlistName: 'Meditative Vibes', playlistGenre: 'ambient', playlistSubgenre: 'meditative'},
+  {name: 'ReggaetonHits', playlistName: 'Reggaeton Hits', playlistGenre: 'latin', playlistSubgenre: 'reggaeton'},
+  {name: 'TechnoBunker', playlistName: 'Techno Bunker', playlistGenre: 'electronic', playlistSubgenre: 'techno'},
+  {name: 'ThrowbackParty', playlistName: 'Throwback Party', playlistGenre: 'pop', playlistSubgenre: 'throwback'},
+  {name: 'TodaysTopHits', playlistName: 'Today\'s Top Hits', playlistGenre: 'pop', playlistSubgenre: 'mainstream'},
+  {name: 'Trap', playlistName: 'Trap', playlistGenre: 'hip-hop', playlistSubgenre: 'trap'},
+  {name: 'TropicalHouse', playlistName: 'Tropical House', playlistGenre: 'electronic', playlistSubgenre: 'tropical'}
+] AS row
+MERGE (p:Individual {name: row.name})
+SET p.playlistName = row.playlistName, p.playlistGenre = row.playlistGenre, p.playlistSubgenre = row.playlistSubgenre
+WITH p
+MATCH (c:Class {name: 'Playlist'})
+MERGE (p)-[:INSTANCE_OF]->(c);
+
+UNWIND [
+  {name: 'Dumfries', placeName: 'Dumfries', cls: 'City'},
+  {name: 'Detroit', placeName: 'Detroit', cls: 'City'},
+  {name: 'Medellin', placeName: 'Medellín', cls: 'City'},
+  {name: 'SantEsteveSesrovires', placeName: 'Sant Esteve Sesrovires', cls: 'City'},
+  {name: 'Atlanta', placeName: 'Atlanta', cls: 'City'},
+  {name: 'Toronto', placeName: 'Toronto', cls: 'City'},
+  {name: 'Houston', placeName: 'Houston', cls: 'City'},
+  {name: 'LosAngeles', placeName: 'Los Angeles', cls: 'City'},
+  {name: 'Lagos', placeName: 'Lagos', cls: 'City'},
+  {name: 'UnitedKingdom', placeName: 'United Kingdom', cls: 'Country'},
+  {name: 'UnitedStates', placeName: 'United States', cls: 'Country'},
+  {name: 'Colombia', placeName: 'Colombia', cls: 'Country'},
+  {name: 'Spain', placeName: 'Spain', cls: 'Country'},
+  {name: 'Canada', placeName: 'Canada', cls: 'Country'},
+  {name: 'Barbados', placeName: 'Barbados', cls: 'Country'},
+  {name: 'Nigeria', placeName: 'Nigeria', cls: 'Country'},
+  {name: 'Europe', placeName: 'Europe', cls: 'Continent'},
+  {name: 'NorthAmerica', placeName: 'North America', cls: 'Continent'},
+  {name: 'SouthAmerica', placeName: 'South America', cls: 'Continent'},
+  {name: 'Africa', placeName: 'Africa', cls: 'Continent'}
+] AS row
+MERGE (p:Individual {name: row.name})
+SET p.placeName = row.placeName
+WITH p, row
+MATCH (c:Class {name: row.cls})
+MERGE (p)-[:INSTANCE_OF]->(c);
+
+//relasi antar individual
+UNWIND [
+  {a: 'ThisIsWhatYouCameFor', b: 'CalvinHarris'},
+  {a: 'ThisIsWhatYouCameFor', b: 'Rihanna'},
+  {a: 'Summer', b: 'CalvinHarris'},
+  {a: 'HoldMe', b: 'Lavern'},
+  {a: 'LoveTheWayYouLie', b: 'Eminem'},
+  {a: 'LoveTheWayYouLie', b: 'Rihanna'},
+  {a: 'Plus57', b: 'KAROLG'},
+  {a: 'Plus57', b: 'Feid'},
+  {a: 'Plus57', b: 'DFZM'},
+  {a: 'Plus57', b: 'OvyOnTheDrums'},
+  {a: 'Plus57', b: 'JBalvin'},
+  {a: 'Plus57', b: 'Maluma'},
+  {a: 'Plus57', b: 'RyanCastro'},
+  {a: 'Plus57', b: 'Blessd'},
+  {a: 'ConAltura', b: 'ROSALIA'},
+  {a: 'ConAltura', b: 'JBalvin'},
+  {a: 'ConAltura', b: 'ElGuincho'},
+  {a: 'HighestInTheRoomRemix', b: 'TravisScott'},
+  {a: 'HighestInTheRoomRemix', b: 'ROSALIA'},
+  {a: 'HighestInTheRoomRemix', b: 'LilBaby'},
+  {a: 'YesIndeed', b: 'LilBaby'},
+  {a: 'YesIndeed', b: 'Drake'},
+  {a: 'BirdsOfAFeather', b: 'BillieEilish'},
+  {a: 'Wildflower', b: 'BillieEilish'},
+  {a: 'WaitForU', b: 'Future'},
+  {a: 'WaitForU', b: 'Drake'},
+  {a: 'WaitForU', b: 'Tems'},
+  {a: 'Touches', b: 'SomnumMagnam'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:PERFORMED_BY]->(y);
+
+UNWIND [
+  {a: 'ThisIsWhatYouCameFor', b: 'ThisIsWhatYouCameForAlbum'},
+  {a: 'Summer', b: 'MotionAlbum'},
+  {a: 'HoldMe', b: 'HoldMeAlbum'},
+  {a: 'LoveTheWayYouLie', b: 'RecoveryAlbum'},
+  {a: 'Plus57', b: 'Plus57Album'},
+  {a: 'ConAltura', b: 'ConAlturaAlbum'},
+  {a: 'HighestInTheRoomRemix', b: 'JACKBOYSAlbum'},
+  {a: 'YesIndeed', b: 'HarderThanEverAlbum'},
+  {a: 'BirdsOfAFeather', b: 'HITMEHARDANDSOFTAlbum'},
+  {a: 'Wildflower', b: 'HITMEHARDANDSOFTAlbum'},
+  {a: 'WaitForU', b: 'INEVERLIKEDYOUAlbum'},
+  {a: 'Touches', b: 'TouchesAlbum'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:IN_ALBUM]->(y);
+
+UNWIND [
+  {a: 'ConAlturaAlbum', b: 'ROSALIA'},
+  {a: 'HITMEHARDANDSOFTAlbum', b: 'BillieEilish'},
+  {a: 'HarderThanEverAlbum', b: 'LilBaby'},
+  {a: 'HoldMeAlbum', b: 'Lavern'},
+  {a: 'INEVERLIKEDYOUAlbum', b: 'Future'},
+  {a: 'JACKBOYSAlbum', b: 'TravisScott'},
+  {a: 'MotionAlbum', b: 'CalvinHarris'},
+  {a: 'Plus57Album', b: 'KAROLG'},
+  {a: 'RecoveryAlbum', b: 'Eminem'},
+  {a: 'ThisIsWhatYouCameForAlbum', b: 'CalvinHarris'},
+  {a: 'TouchesAlbum', b: 'SomnumMagnam'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:ALBUM_BY]->(y);
+
+UNWIND [
+  {a: 'BirdsOfAFeather', b: 'TodaysTopHits'},
+  {a: 'ConAltura', b: 'ReggaetonHits'},
+  {a: 'HoldMe', b: 'DeepHouseRelax'},
+  {a: 'HoldMe', b: 'TropicalHouse'},
+  {a: 'Plus57', b: 'ReggaetonHits'},
+  {a: 'Plus57', b: 'TodaysTopHits'},
+  {a: 'Summer', b: 'EDMHits'},
+  {a: 'Summer', b: 'TechnoBunker'},
+  {a: 'Summer', b: 'ThrowbackParty'},
+  {a: 'ThisIsWhatYouCameFor', b: 'EDMHits'},
+  {a: 'ThisIsWhatYouCameFor', b: 'ThrowbackParty'},
+  {a: 'Touches', b: 'AmbientChill'},
+  {a: 'WaitForU', b: 'AfroLatinParty'},
+  {a: 'WaitForU', b: 'MeditativeVibes'},
+  {a: 'Wildflower', b: 'TodaysTopHits'},
+  {a: 'YesIndeed', b: 'Trap'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:IN_PLAYLIST]->(y);
+
+UNWIND [
+  {a: 'BillieEilish', b: 'LosAngeles'},
+  {a: 'CalvinHarris', b: 'Dumfries'},
+  {a: 'Drake', b: 'Toronto'},
+  {a: 'Eminem', b: 'Detroit'},
+  {a: 'Future', b: 'Atlanta'},
+  {a: 'JBalvin', b: 'Medellin'},
+  {a: 'KAROLG', b: 'Medellin'},
+  {a: 'LilBaby', b: 'Atlanta'},
+  {a: 'ROSALIA', b: 'SantEsteveSesrovires'},
+  {a: 'Rihanna', b: 'Barbados'},
+  {a: 'Tems', b: 'Lagos'},
+  {a: 'TravisScott', b: 'Houston'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:ORIGIN_FROM]->(y);
+
+UNWIND [
+  {a: 'Dumfries', b: 'UnitedKingdom'},
+  {a: 'Detroit', b: 'UnitedStates'},
+  {a: 'Medellin', b: 'Colombia'},
+  {a: 'SantEsteveSesrovires', b: 'Spain'},
+  {a: 'Atlanta', b: 'UnitedStates'},
+  {a: 'Toronto', b: 'Canada'},
+  {a: 'Houston', b: 'UnitedStates'},
+  {a: 'LosAngeles', b: 'UnitedStates'},
+  {a: 'Lagos', b: 'Nigeria'},
+  {a: 'UnitedKingdom', b: 'Europe'},
+  {a: 'UnitedStates', b: 'NorthAmerica'},
+  {a: 'Colombia', b: 'SouthAmerica'},
+  {a: 'Spain', b: 'Europe'},
+  {a: 'Canada', b: 'NorthAmerica'},
+  {a: 'Barbados', b: 'NorthAmerica'},
+  {a: 'Nigeria', b: 'Africa'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:LOCATED_IN]->(y);
+
+UNWIND [
+  {a: 'Blessd', b: 'DFZM'},
+  {a: 'Blessd', b: 'Feid'},
+  {a: 'Blessd', b: 'JBalvin'},
+  {a: 'Blessd', b: 'KAROLG'},
+  {a: 'Blessd', b: 'Maluma'},
+  {a: 'Blessd', b: 'OvyOnTheDrums'},
+  {a: 'Blessd', b: 'RyanCastro'},
+  {a: 'CalvinHarris', b: 'Rihanna'},
+  {a: 'DFZM', b: 'Feid'},
+  {a: 'DFZM', b: 'JBalvin'},
+  {a: 'DFZM', b: 'KAROLG'},
+  {a: 'DFZM', b: 'Maluma'},
+  {a: 'DFZM', b: 'OvyOnTheDrums'},
+  {a: 'DFZM', b: 'RyanCastro'},
+  {a: 'Drake', b: 'Future'},
+  {a: 'Drake', b: 'LilBaby'},
+  {a: 'Drake', b: 'Tems'},
+  {a: 'ElGuincho', b: 'JBalvin'},
+  {a: 'ElGuincho', b: 'ROSALIA'},
+  {a: 'Eminem', b: 'Rihanna'},
+  {a: 'Feid', b: 'JBalvin'},
+  {a: 'Feid', b: 'KAROLG'},
+  {a: 'Feid', b: 'Maluma'},
+  {a: 'Feid', b: 'OvyOnTheDrums'},
+  {a: 'Feid', b: 'RyanCastro'},
+  {a: 'Future', b: 'Tems'},
+  {a: 'JBalvin', b: 'KAROLG'},
+  {a: 'JBalvin', b: 'Maluma'},
+  {a: 'JBalvin', b: 'OvyOnTheDrums'},
+  {a: 'JBalvin', b: 'ROSALIA'},
+  {a: 'JBalvin', b: 'RyanCastro'},
+  {a: 'KAROLG', b: 'Maluma'},
+  {a: 'KAROLG', b: 'OvyOnTheDrums'},
+  {a: 'KAROLG', b: 'RyanCastro'},
+  {a: 'LilBaby', b: 'ROSALIA'},
+  {a: 'LilBaby', b: 'TravisScott'},
+  {a: 'Maluma', b: 'OvyOnTheDrums'},
+  {a: 'Maluma', b: 'RyanCastro'},
+  {a: 'OvyOnTheDrums', b: 'RyanCastro'},
+  {a: 'ROSALIA', b: 'TravisScott'}
+] AS row
+MATCH (x:Individual {name: row.a})
+MATCH (y:Individual {name: row.b})
+MERGE (x)-[:COLLABORATED_WITH]->(y);
+
+//cek jumlah
+MATCH (c:Class) WITH count(c) AS class
+MATCH (i:Individual) WITH class, count(i) AS individual
+MATCH ()-[r]->() RETURN class, individual, count(r) AS relasi;
+```[cite: 1]
