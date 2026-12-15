@@ -51,9 +51,10 @@ ORDER BY ?lagu
 # CQ5: lagu kolaborasi yang hit
 SELECT ?lagu ?popularitas
 WHERE {
-  ?t a :CollaborationTrack , :HitTrack ;
-     :trackName ?lagu ;
-     :trackPopularity ?popularitas .
+  ?t rdf:type :CollaborationTrack .
+  ?t rdf:type :HitTrack .
+  ?t :trackName ?lagu .
+  ?t :trackPopularity ?popularitas .
 }
 ORDER BY DESC(?popularitas)
 
@@ -79,15 +80,15 @@ ORDER BY DESC(?energy)
 # Versi defined class: SELECT ?lagu WHERE { ?t a :AmbientExceptionTrack ; :trackName ?lagu . }
 
 # CQ8: lagu multi-genre
-SELECT ?lagu (GROUP_CONCAT(?namaGenre; SEPARATOR=", ") AS ?genre) (COUNT(?g) AS ?jumlah)
+SELECT DISTINCT ?lagu
 WHERE {
-  ?t a ?g ;
-     :trackName ?lagu .
-  FILTER (?g = :PopTrack || ?g = :RockTrack || ?g = :HipHopTrack || ?g = :LatinTrack || ?g = :ElectronicTrack || ?g = :AmbientTrack)
-  BIND (STRAFTER(STR(?g), "#") AS ?namaGenre)
+  ?t rdf:type ?g1 .
+  ?t rdf:type ?g2 .
+  ?t :trackName ?lagu .
+  FILTER (?g1 != ?g2)
+  FILTER (?g1 = :PopTrack || ?g1 = :RockTrack || ?g1 = :HipHopTrack || ?g1 = :LatinTrack || ?g1 = :ElectronicTrack || ?g1 = :AmbientTrack)
+  FILTER (?g2 = :PopTrack || ?g2 = :RockTrack || ?g2 = :HipHopTrack || ?g2 = :LatinTrack || ?g2 = :ElectronicTrack || ?g2 = :AmbientTrack)
 }
-GROUP BY ?lagu
-HAVING (COUNT(?g) > 1)
 ORDER BY ?lagu
 
 # CQ9: artis bukan Amerika Utara
@@ -102,25 +103,4 @@ WHERE {
 ORDER BY ?status ?artis
 
 # CQ10: jalur KAROL G ke Drake
-# (a) jarak terpendek, dicek sampai 4 hop
-SELECT DISTINCT ?hop
-WHERE {
-  { :KAROLG :collaboratedWith :Drake . BIND (1 AS ?hop) }
-  UNION
-  { :KAROLG :collaboratedWith ?y1 . ?y1 :collaboratedWith :Drake . BIND (2 AS ?hop) }
-  UNION
-  { :KAROLG :collaboratedWith ?y1 . ?y1 :collaboratedWith ?y2 . ?y2 :collaboratedWith :Drake . BIND (3 AS ?hop) }
-  UNION
-  { :KAROLG :collaboratedWith ?y1 . ?y1 :collaboratedWith ?y2 . ?y2 :collaboratedWith ?y3 . ?y3 :collaboratedWith :Drake . BIND (4 AS ?hop) }
-}
-ORDER BY ?hop
-
-# (b) jalur 4 hop [REASONER]
-SELECT DISTINCT ?a1 ?a2 ?a3
-WHERE {
-  :KAROLG :collaboratedWith ?x1 .
-  ?x1 :collaboratedWith ?x2 .
-  ?x2 :collaboratedWith ?x3 .
-  ?x3 :collaboratedWith :Drake .
-  ?x1 :artistName ?a1 . ?x2 :artistName ?a2 . ?x3 :artistName ?a3 .
-}
+# tidak bisa secara praktis
