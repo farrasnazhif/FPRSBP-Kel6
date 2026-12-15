@@ -35,8 +35,6 @@ WHERE {
 }
 ORDER BY ?lagu
 
-# Tanpa reasoner: SELECT DISTINCT ?lagu WHERE { ?t a/rdfs:subClassOf* :ElectronicTrack ; :trackName ?lagu . } ORDER BY ?lagu
-
 
 # CQ4: lagu artis asal Eropa [REASONER]
 SELECT DISTINCT ?lagu ?artis
@@ -86,25 +84,25 @@ ORDER BY DESC(?energy)
 # Versi defined class: SELECT ?lagu WHERE { ?t a :AmbientExceptionTrack ; :trackName ?lagu . }
 
 
-# CQ8: lagu multi-genre
-SELECT ?lagu (GROUP_CONCAT(DISTINCT ?namaGenre; separator=", ") AS ?genre) (COUNT(DISTINCT ?g) AS ?jumlah)
+# CQ8: lagu multi-genre [REASONER]
+SELECT ?lagu (GROUP_CONCAT(?namaGenre; SEPARATOR=", ") AS ?genre) (COUNT(?g) AS ?jumlah)
 WHERE {
-  VALUES ?g { :PopTrack :RockTrack :HipHopTrack :LatinTrack :ElectronicTrack :AmbientTrack }
-  ?t a/rdfs:subClassOf* ?g ;
+  ?t a ?g ;
      :trackName ?lagu .
+  FILTER (?g = :PopTrack || ?g = :RockTrack || ?g = :HipHopTrack || ?g = :LatinTrack || ?g = :ElectronicTrack || ?g = :AmbientTrack)
   BIND (STRAFTER(STR(?g), "#") AS ?namaGenre)
 }
 GROUP BY ?lagu
-HAVING (COUNT(DISTINCT ?g) > 1)
+HAVING (COUNT(?g) > 1)
 ORDER BY ?lagu
 
 
-# CQ9: artis bukan Amerika Utara
+# CQ9: artis bukan Amerika Utara [REASONER]
 SELECT DISTINCT ?artis ?asal ?status
 WHERE {
-  ?a a/rdfs:subClassOf* :Artist ;
+  ?a a :Artist ;
      :artistName ?artis .
-  FILTER NOT EXISTS { ?a a :NorthAmericanArtist . }
+  MINUS { ?a a :NorthAmericanArtist . }
   OPTIONAL { ?a :originFrom ?o . ?o :placeName ?asal . }
   BIND (IF(BOUND(?o), "diketahui bukan Amerika Utara", "ASAL TIDAK DIKETAHUI") AS ?status)
 }
@@ -112,15 +110,25 @@ ORDER BY ?status ?artis
 
 
 # CQ10: jalur KAROL G ke Drake
-# (a) ASK
-ASK { :KAROLG (:collaboratedWith|^:collaboratedWith)+ :Drake . }
+# (a) jarak terpendek, dicek sampai 4 hop [REASONER]
+SELECT DISTINCT ?hop
+WHERE {
+  { :KAROLG :collaboratedWith :Drake . BIND (1 AS ?hop) }
+  UNION
+  { :KAROLG :collaboratedWith ?y1 . ?y1 :collaboratedWith :Drake . BIND (2 AS ?hop) }
+  UNION
+  { :KAROLG :collaboratedWith ?y1 . ?y1 :collaboratedWith ?y2 . ?y2 :collaboratedWith :Drake . BIND (3 AS ?hop) }
+  UNION
+  { :KAROLG :collaboratedWith ?y1 . ?y1 :collaboratedWith ?y2 . ?y2 :collaboratedWith ?y3 . ?y3 :collaboratedWith :Drake . BIND (4 AS ?hop) }
+}
+ORDER BY ?hop
 
-# (b) jalur 4 hop
+# (b) jalur 4 hop [REASONER]
 SELECT DISTINCT ?a1 ?a2 ?a3
 WHERE {
-  :KAROLG (:collaboratedWith|^:collaboratedWith) ?x1 .
-  ?x1 (:collaboratedWith|^:collaboratedWith) ?x2 .
-  ?x2 (:collaboratedWith|^:collaboratedWith) ?x3 .
-  ?x3 (:collaboratedWith|^:collaboratedWith) :Drake .
+  :KAROLG :collaboratedWith ?x1 .
+  ?x1 :collaboratedWith ?x2 .
+  ?x2 :collaboratedWith ?x3 .
+  ?x3 :collaboratedWith :Drake .
   ?x1 :artistName ?a1 . ?x2 :artistName ?a2 . ?x3 :artistName ?a3 .
 }
