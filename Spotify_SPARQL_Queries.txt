@@ -27,7 +27,7 @@ WHERE {
 ORDER BY DESC(?popularitas)
 
 
-# CQ3: lagu Electronic + subgenre [REASONER]
+# CQ3: lagu Electronic + subgenre
 SELECT DISTINCT ?lagu
 WHERE {
   ?t a :ElectronicTrack ;
@@ -36,7 +36,7 @@ WHERE {
 ORDER BY ?lagu
 
 
-# CQ4: lagu artis asal Eropa [REASONER]
+# CQ4: lagu artis asal Eropa
 SELECT DISTINCT ?lagu ?artis
 WHERE {
   ?t :performedBy ?a ;
@@ -46,11 +46,9 @@ WHERE {
   ?kota :locatedIn :Europe .
 }
 ORDER BY ?lagu
-
 # Versi defined class: SELECT DISTINCT ?lagu WHERE { ?t :performedBy ?a ; :trackName ?lagu . ?a a :EuropeanArtist . } ORDER BY ?lagu
 
-
-# CQ5: lagu kolaborasi yang hit [REASONER]
+# CQ5: lagu kolaborasi yang hit
 SELECT ?lagu ?popularitas
 WHERE {
   ?t a :CollaborationTrack , :HitTrack ;
@@ -58,7 +56,6 @@ WHERE {
      :trackPopularity ?popularitas .
 }
 ORDER BY DESC(?popularitas)
-
 
 # CQ6: kolaborator Rihanna
 SELECT DISTINCT ?kolaborator
@@ -70,7 +67,6 @@ WHERE {
 }
 ORDER BY ?kolaborator
 
-
 # CQ7: lagu ambient pengecualian
 SELECT ?lagu ?energy ?status
 WHERE {
@@ -80,11 +76,9 @@ WHERE {
   BIND (IF(?energy >= 0.40, "PENGECUALIAN", "sesuai default tenang") AS ?status)
 }
 ORDER BY DESC(?energy)
-
 # Versi defined class: SELECT ?lagu WHERE { ?t a :AmbientExceptionTrack ; :trackName ?lagu . }
 
-
-# CQ8: lagu multi-genre [REASONER]
+# CQ8: lagu multi-genre
 SELECT ?lagu (GROUP_CONCAT(?namaGenre; SEPARATOR=", ") AS ?genre) (COUNT(?g) AS ?jumlah)
 WHERE {
   ?t a ?g ;
@@ -96,8 +90,7 @@ GROUP BY ?lagu
 HAVING (COUNT(?g) > 1)
 ORDER BY ?lagu
 
-
-# CQ9: artis bukan Amerika Utara [REASONER]
+# CQ9: artis bukan Amerika Utara
 SELECT DISTINCT ?artis ?asal ?status
 WHERE {
   ?a a :Artist ;
@@ -108,9 +101,8 @@ WHERE {
 }
 ORDER BY ?status ?artis
 
-
 # CQ10: jalur KAROL G ke Drake
-# (a) jarak terpendek, dicek sampai 4 hop [REASONER]
+# (a) jarak terpendek, dicek sampai 4 hop
 SELECT DISTINCT ?hop
 WHERE {
   { :KAROLG :collaboratedWith :Drake . BIND (1 AS ?hop) }
