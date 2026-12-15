@@ -1,1556 +1,1196 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rdf:RDF
-   xmlns="http://www.semanticweb.org/rsbp/spotify#"
-   xmlns:owl="http://www.w3.org/2002/07/owl#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
->
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Wildflower">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
-    <rdfs:label>WILDFLOWER</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WILDFLOWER</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">93</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.467</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.247</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">148.101</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.612</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000271</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-17T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameFor">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
-    <rdfs:label>This Is What You Came For</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This Is What You Came For</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">77</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.631</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.927</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">123.962</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.199</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.119</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2016-04-29T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameForAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#EDMHits"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#originFrom">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TouchesAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>Touches</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Touches</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#UnitedKingdom">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>United Kingdom</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">United Kingdom</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6589e875bd794e14aa762bb72f4e91df">
-    <rdf:first rdf:nodeID="N5efa782518c3465a8481b65ff25cad3c"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Barbados">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>Barbados</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbados</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbd83b9805dde420fb10f08ffd38ab6f8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#DFZM"/>
-    <rdf:rest rdf:nodeID="N7999372320ee42159bf393f6cc434d05"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N15e20cb6648c4229a628a69ff26756d3">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Nigeria"/>
-    <rdf:rest rdf:nodeID="N8ce02c06d9e44bf6a72e18a79b7b3166"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N46e35df89a454494ac2d4b213304697b">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#danceability"/>
-    <owl:someValuesFrom rdf:nodeID="N267c9dbe02914259862b6e802c26090e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#JBalvin">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>J Balvin</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J Balvin</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Medellin"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#WaitForU">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientTrack"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#LatinTrack"/>
-    <rdfs:label>WAIT FOR U (feat. Drake &amp; Tems)</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WAIT FOR U (feat. Drake &amp; Tems)</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.463</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.642</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">83.389</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.314</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-04-29T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#INEVERLIKEDYOUAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Drake"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#AfroLatinParty"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#MeditativeVibes"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N63dd137c6dd64141b70a489f7e5466cd">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-    <rdf:rest rdf:nodeID="N65574792cf6141edbf31de8dbc99309a"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LosAngeles">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Los Angeles</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Los Angeles</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Spain">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>Spain</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spain</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na62185d9e4c24096899bcea1e22f786d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#performedBy"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2c477c41e91246279e6a4fdd0974c168">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#WaitForU"/>
-    <rdf:rest rdf:nodeID="Ndcfc9d6cbda041319c03a955ace4559c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AfroLatinParty">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Afro-Latin Party</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Afro-Latin Party</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">latin</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">afro-latin</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8ce02c06d9e44bf6a72e18a79b7b3166">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
-    <rdf:rest rdf:nodeID="Naa7094bd79ea414fba2b2bf096c2932a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne10051e6b9cb4823b6536bb4c336bf57">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#TropicalHouse"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naa7094bd79ea414fba2b2bf096c2932a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
-    <rdf:rest rdf:nodeID="N594cf5c903c443bb8f88c24c099c18d8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HoldMe">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#DeepHouseTrack"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TropicalHouseTrack"/>
-    <rdfs:label>Hold Me</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hold Me</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.762</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.942</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120.0</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.586</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.764</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-31T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HoldMeAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lavern"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#DeepHouseRelax"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TropicalHouse"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TropicalHouse">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Tropical House</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tropical House</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">electronic</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tropical</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Ovy On The Drums</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ovy On The Drums</artistName>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DanceableTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>defined: danceability &gt;= 0.70</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="N97ae2a937cb444e7ac23ed3255f164ea"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#MotionAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>Motion</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Motion</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#UnitedStates">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>United States</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">United States</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ElGuincho">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>El Guincho</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">El Guincho</artistName>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Future">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Future</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Future</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Atlanta"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndcfc9d6cbda041319c03a955ace4559c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Touches"/>
-    <rdf:rest rdf:nodeID="Nc4d08213cce049498716c6bf2586451a"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TechnoBunker">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Techno Bunker</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Techno Bunker</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">electronic</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">techno</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#albumBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#energy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#playlistName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Medellin">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Medellín</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Medellín</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Colombia"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Canada">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>Canada</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Canada</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Today's Top Hits</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Today's Top Hits</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pop</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mainstream</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Lagos">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Lagos</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lagos</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Nigeria"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6dd719c1023f431695188512f1c9ce16">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <rdf:rest rdf:nodeID="Nfdf8910b016f4653b780d5c7db457875"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Tems">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Tems</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tems</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lagos"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#inPlaylist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N78bb2a11bd1e499882b47ffcbe627b7c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <rdf:rest rdf:nodeID="N2de202222d6a42058b94722844c48e88"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5725b486a7894f949c2fdca0042583d5">
-    <rdf:first rdf:nodeID="Nda317dfca63c4fa9b21880617b777ada"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Blessd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Blessd</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blessd</artistName>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#DFZM"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Eminem">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Eminem</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eminem</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Detroit"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#YesIndeed">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TrapTrack"/>
-    <rdfs:label>Yes Indeed</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yes Indeed</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.963</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.346</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">119.957</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0355</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2018-05-18T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HarderThanEverAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Drake"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#Trap"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3b29dacd20a8421d8c7398ac5220c938">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
-    <rdf:rest rdf:nodeID="N63dd137c6dd64141b70a489f7e5466cd"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Summer">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TechnoTrack"/>
-    <rdfs:label>Summer</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Summer</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">81</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.596</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.856</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">127.949</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0211</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0178</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2014-10-31T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#MotionAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#EDMHits"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TechnoBunker"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N127b8e2ec1b14ab2aeefc08c16cf82e1">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Eminem"/>
-    <rdf:rest rdf:nodeID="Ne8b05b95e76645d1a5da2cd7c5d6557a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7533348e58e3474b8e837be4828813f3">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Plus57Album"/>
-    <rdf:rest rdf:nodeID="N210edb1e6c81473b96671dbd32a50f7e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N416e5c977cf943a2a58cf49ed6b27db6">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Canada"/>
-    <rdf:rest rdf:nodeID="N09c66690a89b46da832e7d0c902ce7f6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#collaboratedWith">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SantEsteveSesrovires">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Sant Esteve Sesrovires</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sant Esteve Sesrovires</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Spain"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AlternativeRockTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#RockTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#locatedIn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5875a098d1b0487aaae4ebbbb38d9dbf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#originFrom"/>
-    <owl:someValuesFrom rdf:nodeID="N69b09c058835461d852db7266744aabf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#BillieEilish">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Billie Eilish</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Billie Eilish</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#LosAngeles"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ROSALIA">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>ROSALÍA</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ROSALÍA</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#SantEsteveSesrovires"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Plus57">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonTrack"/>
-    <rdfs:label>+57</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">+57</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">84</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.848</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.712</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">91.98</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.221</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-11-08T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#Plus57Album"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#DFZM"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Blessd"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd73cf57a2e4f476ab061e420be81814d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#locatedIn"/>
-    <owl:hasValue rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>HIT ME HARD AND SOFT</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIT ME HARD AND SOFT</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5efa782518c3465a8481b65ff25cad3c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#trackPopularity"/>
-    <owl:someValuesFrom rdf:nodeID="N0c9519d4367941c3a6f8ebed4c52b2fd"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2ef69fcd94124d5a9cea94c0bb40b69a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Colombia"/>
-    <rdf:rest rdf:nodeID="Na17049a5db1747d5b7fa69aa2d65c750"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Throwback Party</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Throwback Party</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pop</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">throwback</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Feid">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Feid</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Feid</artistName>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Africa">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
-    <rdfs:label>Africa</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Africa</placeName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na17049a5db1747d5b7fa69aa2d65c750">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Spain"/>
-    <rdf:rest rdf:nodeID="N416e5c977cf943a2a58cf49ed6b27db6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HouseTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack"/>
-    <rdfs:comment>subgenre (tingkat perantara)</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DeepHouseTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HouseTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0c9519d4367941c3a6f8ebed4c52b2fd">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    <owl:withRestrictions rdf:nodeID="N54db4a6a2306423fad0f709e7f97041b"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#inAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Group">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:comment>grup/band</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LoveTheWayYouLie">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:label>Love The Way You Lie</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Love The Way You Lie</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">83</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.749</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.925</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">86.989</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.241</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2010-06-18T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#RecoveryAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Eminem"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naa89d5cf01964966a8500cc9102ad017">
-    <rdf:first rdf:nodeID="Nce6ff3a58aaf4ce0b157c634e7ae9171"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#CalvinHarris">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Calvin Harris</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calvin Harris</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Dumfries"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#BirdsOfAFeather">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
-    <rdfs:label>BIRDS OF A FEATHER</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BIRDS OF A FEATHER</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">97</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.747</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.507</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">104.978</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0608</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-17T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb2d759c9d9054277a79275f91c1722fa">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-    <rdf:rest rdf:nodeID="N3b29dacd20a8421d8c7398ac5220c938"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5542bc444c604f5b891c0983f41eb381">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameFor"/>
-    <rdf:rest rdf:nodeID="N501bd47b30f147168d58f1fdf338933c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ConAltura">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonTrack"/>
-    <rdfs:label>Con Altura</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Con Altura</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">69</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.882</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.689</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">97.963</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.39</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.00325</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-03-28T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#ConAlturaAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElGuincho"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N210edb1e6c81473b96671dbd32a50f7e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#RecoveryAlbum"/>
-    <rdf:rest rdf:nodeID="N191287a4e1614e6d9224ac09d489b3df"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfdf8910b016f4653b780d5c7db457875">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-    <rdf:rest rdf:nodeID="Nc8b4a4eb5ced45789d08da508a422a7d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndefbeb58dbc34d659126494539a602a1">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#energy"/>
-    <owl:someValuesFrom rdf:nodeID="N5159f16307fb4671b7a1107e573cc17c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#INEVERLIKEDYOUAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>I NEVER LIKED YOU</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">I NEVER LIKED YOU</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5d9cd8f0ca0f4da38dd01a6400febeb4">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdf:rest rdf:nodeID="N6589e875bd794e14aa762bb72f4e91df"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5159f16307fb4671b7a1107e573cc17c">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-    <owl:withRestrictions rdf:nodeID="Nf0a0f45093f74076b108693528755c39"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Touches">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientTrack"/>
-    <rdfs:label>Touches</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Touches</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.138</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.00161</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">140.997</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.977</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.971</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-19T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#TouchesAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam"/>
-    <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientChill"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#KAROLG">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>KAROL G</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KAROL G</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Medellin"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameForAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>This Is What You Came For</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">This Is What You Came For</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Drake">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Drake</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Drake</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Toronto"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc63ec936a53e48c9a3989c592d19f6b8">
-    <rdf:first rdf:nodeID="N5875a098d1b0487aaae4ebbbb38d9dbf"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TropicalHouseTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HouseTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4c31bf62f51e4398b4c93a3f57d20caf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#SantEsteveSesrovires"/>
-    <rdf:rest rdf:nodeID="Nb6cf4f72b69d4f3aad67e5e98cac1e7d"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HarderThanEverAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>Harder Than Ever</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Harder Than Ever</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Track">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>lagu</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#performs">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#performedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N594cf5c903c443bb8f88c24c099c18d8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#SouthAmerica"/>
-    <rdf:rest rdf:nodeID="N18a99898f1ea46ef9d666a8a85508b9d"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HoldMeAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>Hold Me</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hold Me</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lavern"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#NorthAmerica">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
-    <rdfs:label>North America</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">North America</placeName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N40460e3127824360a1c430a3d5d6e8d8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Wildflower"/>
-    <rdf:rest rdf:nodeID="N2c477c41e91246279e6a4fdd0974c168"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9a92a3774ea74c848716d336a2f3d8e7">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#energy"/>
-    <owl:someValuesFrom rdf:nodeID="N2ca4331e27244a21bdb02eae5d0e14be"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nff1b0b61ccf14b50bdb695d160d2bea5">
-    <rdf:first rdf:nodeID="Na62185d9e4c24096899bcea1e22f786d"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#NonNorthAmericanArtist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>CQ9 versi OWA: reasoner hanya memasukkan artis yang TERBUKTI bukan dari Amerika Utara</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="Nf5bb488f86a74e86b84fd8bd5168a08c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na4d02286db0b42869958d3505fda659b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LilBaby">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Lil Baby</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lil Baby</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Atlanta"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1294c132f7554e8cb7384d4a556a5bb2">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#MotionAlbum"/>
-    <rdf:rest rdf:nodeID="N7533348e58e3474b8e837be4828813f3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#acousticness">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Atlanta">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Atlanta</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Atlanta</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Nigeria">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>Nigeria</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nigeria</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Africa"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#RockTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:comment>genre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Plus57Album">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>+57</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">+57</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AfroHouseTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HouseTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4f06491dac2543d89b57909a94bc8882">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElGuincho"/>
-    <rdf:rest rdf:nodeID="N127b8e2ec1b14ab2aeefc08c16cf82e1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Trap">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Trap</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trap</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hip-hop</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">trap</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:comment>genre; default: tenang (energy &lt; 0.40)</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#releaseDate">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#albumName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N92baa5f0f6254a03a6fb56dbcdb38c8e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ConAltura"/>
-    <rdf:rest rdf:nodeID="N8c379272ecd445f6a0e85d6e4d5ed19f"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N11eda8c8d91c464ea3ccb5a8fe8b9cf5">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N89ad2cf5a5c146e498efe253440343bf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N267c9dbe02914259862b6e802c26090e">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-    <owl:withRestrictions rdf:nodeID="Nf68272299ceb4c0592aa50ab575da091"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N89ad2cf5a5c146e498efe253440343bf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdf:rest rdf:nodeID="Nc63ec936a53e48c9a3989c592d19f6b8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#EuropeanArtist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:comment>CQ4: artis yang asalnya (via locatedIn transitif) di Europe</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="Na920648ffcc5417b974d14c6fb7b4762"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#trackName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#placeName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N55ce9951657644aa9d4d0966e72876ea">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#LosAngeles"/>
-    <rdf:rest rdf:nodeID="N24e43b0548f9459fa1d9b9697101a85f"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7999372320ee42159bf393f6cc434d05">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Drake"/>
-    <rdf:rest rdf:nodeID="N4f06491dac2543d89b57909a94bc8882"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#MeditativeVibes">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Meditative Vibes</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meditative Vibes</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ambient</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">meditative</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SouthAmerica">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
-    <rdfs:label>South America</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">South America</placeName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HighestInTheRoomRemix">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:label>HIGHEST IN THE ROOM (feat. ROSALÍA &amp; Lil Baby) - REMIX</rdfs:label>
-    <trackName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIGHEST IN THE ROOM (feat. ROSALÍA &amp; Lil Baby) - REMIX</trackName>
-    <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">61</trackPopularity>
-    <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.559</danceability>
-    <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.491</energy>
-    <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">153.131</tempo>
-    <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0567</acousticness>
-    <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
-    <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-12-27T00:00:00</releaseDate>
-    <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#JACKBOYSAlbum"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-    <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#danceability">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:comment>genre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2ca4331e27244a21bdb02eae5d0e14be">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-    <owl:withRestrictions rdf:nodeID="Naa89d5cf01964966a8500cc9102ad017"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0c14075bab4148a08b0472719b91b92c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#BirdsOfAFeather"/>
-    <rdf:rest rdf:nodeID="N40460e3127824360a1c430a3d5d6e8d8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8c379272ecd445f6a0e85d6e4d5ed19f">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#HighestInTheRoomRemix"/>
-    <rdf:rest rdf:nodeID="Nae2fa156c39346f5878fd78ff131a240"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientChill">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Ambient Chill</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ambient Chill</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ambient</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">chill</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N889f32fe17f34ff4b0779e96b20726c9">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#HoldMe"/>
-    <rdf:rest rdf:nodeID="Nc051d51842ee4453b3ec29e1220e07f0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf690efdb44e5461c84276b7b601bd79a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N5d9cd8f0ca0f4da38dd01a6400febeb4"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Rihanna">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Rihanna</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rihanna</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Barbados"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#CollaborationTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>defined: performedBy min 2 Artist</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="N8eaa9eb1ab5e475f802166c4a3e751ca"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N65ce66bb4afa42059a3ba209638cede6">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdf:rest rdf:nodeID="Nff1b0b61ccf14b50bdb695d160d2bea5"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:label>Katalog Lagu Spotify - FP RSBP 2026 (Pasangan B)</rdfs:label>
-    <rdfs:comment>Subset minimal dari Spotify Music Dataset (Kaggle, solomonameh). Asal artis dari Wikipedia. Jalankan reasoner HermiT sebelum query SPARQL.</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N132b11b117e44bb9bcc22d70885bfeee">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Houston"/>
-    <rdf:rest rdf:nodeID="N55ce9951657644aa9d4d0966e72876ea"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Somnum Magnam</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Somnum Magnam</artistName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfe21f55c824c4ddf906dc7f1661a4389">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#JACKBOYSAlbum"/>
-    <rdf:rest rdf:nodeID="N1294c132f7554e8cb7384d4a556a5bb2"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#City">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-    <rdfs:comment>kota</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HitTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>defined: trackPopularity &gt;= 80</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="Nf690efdb44e5461c84276b7b601bd79a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb6cf4f72b69d4f3aad67e5e98cac1e7d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Atlanta"/>
-    <rdf:rest rdf:nodeID="Nfd1fe7017c4e406ab1304a02ab0a4040"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#playlistGenre">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Toronto">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Toronto</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Toronto</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Canada"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nafb32b1d74c7433fb9c190a799de2210">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Dumfries"/>
-    <rdf:rest rdf:nodeID="N4a1a48fdb2c24af3abdee69bc2475732"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N119b51dab17d4b3fa267288f564c17e0">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#DeepHouseRelax"/>
-    <rdf:rest rdf:nodeID="Nf9d00cb09a554645959c7baa5343b118"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na6c92b8a636048eab32a29db6cc6fe68">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits"/>
-    <rdf:rest rdf:nodeID="N30c0a8c6796e452585bd5b4a3ca028cf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Reggaeton Hits</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reggaeton Hits</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">latin</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">reggaeton</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nda317dfca63c4fa9b21880617b777ada">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#originFrom"/>
-    <owl:someValuesFrom rdf:nodeID="Nd73cf57a2e4f476ab061e420be81814d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N18a99898f1ea46ef9d666a8a85508b9d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Africa"/>
-    <rdf:rest rdf:nodeID="Na3a4c956a9b345a59d1ba4b0980d67f4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne4cdd3963c60445cbf6c1ae4c84e8518">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdf:rest rdf:nodeID="Nfc1ca9d9b33944b9b3c7a166dc17806c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#JACKBOYSAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>JACKBOYS</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JACKBOYS</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbf65bfbecc57427b966d645135409baf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
-    <owl:distinctMembers rdf:nodeID="N5542bc444c604f5b891c0983f41eb381"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf15dc4602c2b4018bb506dc90a5581d4">
-    <rdf:first rdf:nodeID="N9a92a3774ea74c848716d336a2f3d8e7"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc051d51842ee4453b3ec29e1220e07f0">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#LoveTheWayYouLie"/>
-    <rdf:rest rdf:nodeID="Nda88b3768e5c44069ac9897dcfe1b866"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N282e8cb83409486d96114800464fc91d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Trap"/>
-    <rdf:rest rdf:nodeID="Ne10051e6b9cb4823b6536bb4c336bf57"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Houston">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Houston</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Houston</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TravisScott">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdfs:label>Travis Scott</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Travis Scott</artistName>
-    <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Houston"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na5ce0d79011d48aeaaaaca59450351c3">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
-    <rdf:rest rdf:nodeID="Nc9e8b77f58a4478a89879e4a39fd158d"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Continent">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-    <rdfs:comment>benua</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#instrumentalness">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#containsTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#inPlaylist"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DeepHouseRelax">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>Deep House Relax</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deep House Relax</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">electronic</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">deep house</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Lavern">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Lavern</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lavern</artistName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N088d729ff9254f079e1ca7f8bf8a60ca">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="N247f3631d6f0449b87104651dbe6d943"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8eaa9eb1ab5e475f802166c4a3e751ca">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N65ce66bb4afa42059a3ba209638cede6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf68272299ceb4c0592aa50ab575da091">
-    <rdf:first rdf:nodeID="N5f36e2e852bd4562b2d842a22930435d"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N49279f68990441f9af50829cd16861c0">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
-    <rdf:rest rdf:nodeID="N78bb2a11bd1e499882b47ffcbe627b7c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#performedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N25b20fd5625647a88dcb11302db90773">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdf:rest rdf:nodeID="Na28a5fcc9ef14ef49241ba95e97a923b"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Europe">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
-    <rdfs:label>Europe</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Europe</placeName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#playlistSubgenre">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N559935c42a8b4dabaaaa8eb38766467f">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdf:rest rdf:nodeID="N9ace5e260b0b434ea79f2606cf18ebaf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Detroit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Detroit</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Detroit</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb5e708ce01054229b2c0363eae8c0546">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedKingdom"/>
-    <rdf:rest rdf:nodeID="N21f8ce24c37c42a9a1befee4e5e3978b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N09c66690a89b46da832e7d0c902ce7f6">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Barbados"/>
-    <rdf:rest rdf:nodeID="N15e20cb6648c4229a628a69ff26756d3"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#RecoveryAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>Recovery</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recovery</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Eminem"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N21f8ce24c37c42a9a1befee4e5e3978b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
-    <rdf:rest rdf:nodeID="N2ef69fcd94124d5a9cea94c0bb40b69a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9e9f331bc2564924b3524c714ca4f86f">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientTrack"/>
-    <rdf:rest rdf:nodeID="Nf15dc4602c2b4018bb506dc90a5581d4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N214b4e837ece4051b11548632a499695">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
-    <rdf:rest rdf:nodeID="N70dcf70a398641e988327217c99a5aef"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nab8dbb443d334810841314d1e3aa425b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#HarderThanEverAlbum"/>
-    <rdf:rest rdf:nodeID="N63d41bba213047298e011da098a19575"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2de202222d6a42058b94722844c48e88">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <rdf:rest rdf:nodeID="Nb2d759c9d9054277a79275f91c1722fa"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Place">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>tempat</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N648ea0a2b37646e9beb4ce81d610d832">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#TouchesAlbum"/>
-    <rdf:rest rdf:nodeID="N214b4e837ece4051b11548632a499695"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Artist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>artis</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Album">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>album</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2e6d673fef17490c8e8c752c4873881d">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:complementOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmericanArtist"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N70dcf70a398641e988327217c99a5aef">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Blessd"/>
-    <rdf:rest rdf:nodeID="N02c06929c00a467cbb792028e26d4323"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N548532e83edf4d6485f2f06d1dfad1db">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdf:rest rdf:nodeID="N559935c42a8b4dabaaaa8eb38766467f"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf98e060bb75243469e08dd38c498de9d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdf:rest rdf:nodeID="N32658a03a0524679873908af7b9cef02"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf5bb488f86a74e86b84fd8bd5168a08c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Nba43afc9dccf4235a5d7ba2f11109c52"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N051382007d124b13abc89be843a7ad28">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
-    <rdf:rest rdf:nodeID="N4fb1a3e6998e4fdf8f56c9464d4159ce"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc4d08213cce049498716c6bf2586451a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ConAlturaAlbum"/>
-    <rdf:rest rdf:nodeID="Nbbefd27d80d94aa88b4d0bdae88ae5c4"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N512799256ad44f3980fbbbe4f054e7e2">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N28f87db15ff8480c83819b8bdbd4c7b1">
-    <rdf:first rdf:nodeID="N2e6d673fef17490c8e8c752c4873881d"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#EDMHits">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdfs:label>EDM Hits</rdfs:label>
-    <playlistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EDM Hits</playlistName>
-    <playlistGenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">electronic</playlistGenre>
-    <playlistSubgenre rdf:datatype="http://www.w3.org/2001/XMLSchema#string">modern</playlistSubgenre>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N02c06929c00a467cbb792028e26d4323">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
-    <rdf:rest rdf:nodeID="Nbd83b9805dde420fb10f08ffd38ab6f8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb4b66907e1c04275aec8bd6670d5a2ea">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="Nf98e060bb75243469e08dd38c498de9d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N247f3631d6f0449b87104651dbe6d943">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdf:rest rdf:nodeID="N548532e83edf4d6485f2f06d1dfad1db"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb1711a37025b4283abfd612cd85b7362">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="Na5ce0d79011d48aeaaaaca59450351c3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N63d41bba213047298e011da098a19575">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#HoldMeAlbum"/>
-    <rdf:rest rdf:nodeID="N11cc9f89906049d3b1dbae292c1a5ebf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#trackPopularity">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfc1ca9d9b33944b9b3c7a166dc17806c">
-    <rdf:first rdf:nodeID="Ndefbeb58dbc34d659126494539a602a1"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9ace5e260b0b434ea79f2606cf18ebaf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
-    <rdf:rest rdf:nodeID="Na4d02286db0b42869958d3505fda659b"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Dumfries">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
-    <rdfs:label>Dumfries</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dumfries</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedKingdom"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TechnoTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ConAlturaAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
-    <rdfs:label>Con Altura</rdfs:label>
-    <albumName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Con Altura</albumName>
-    <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Country">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
-    <rdfs:comment>negara</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncdfb22c1ff534e5682094db339610444">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
-    <rdf:rest rdf:nodeID="N282e8cb83409486d96114800464fc91d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N54db4a6a2306423fad0f709e7f97041b">
-    <rdf:first rdf:nodeID="Nd47cc1d062f044a98dafcee1c77b325f"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4fb1a3e6998e4fdf8f56c9464d4159ce">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
-    <rdf:rest rdf:nodeID="Nafb32b1d74c7433fb9c190a799de2210"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Colombia">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdfs:label>Colombia</rdfs:label>
-    <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Colombia</placeName>
-    <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#SouthAmerica"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#artistName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TrapTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HipHopTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na3a4c956a9b345a59d1ba4b0980d67f4">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#AfroLatinParty"/>
-    <rdf:rest rdf:nodeID="N0cc5ab977698472ca74a7cce41a22a2d"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Playlist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>playlist</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DrillTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HipHopTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DFZM">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>DFZM</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DFZM</artistName>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SoloArtist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:comment>artis solo</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Maluma">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Maluma</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Maluma</artistName>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
-    <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#tempo">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf0a0f45093f74076b108693528755c39">
-    <rdf:first rdf:nodeID="N71ef36de0c1b4094b6c2cef35e234069"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4bcf076560844b938e6f2177672f9ced">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N9e9f331bc2564924b3524c714ca4f86f"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc9e8b77f58a4478a89879e4a39fd158d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Group"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nda88b3768e5c44069ac9897dcfe1b866">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Plus57"/>
-    <rdf:rest rdf:nodeID="N92baa5f0f6254a03a6fb56dbcdb38c8e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4a42b926479145f0837cb33494c9b579">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Ne4cdd3963c60445cbf6c1ae4c84e8518"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N24e43b0548f9459fa1d9b9697101a85f">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lagos"/>
-    <rdf:rest rdf:nodeID="Nb5e708ce01054229b2c0363eae8c0546"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#RyanCastro">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:label>Ryan Castro</rdfs:label>
-    <artistName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ryan Castro</artistName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N027b216de9944dc8a8be77172e4e2b7b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
-    <rdf:rest rdf:nodeID="N6dd719c1023f431695188512f1c9ce16"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0cc5ab977698472ca74a7cce41a22a2d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientChill"/>
-    <rdf:rest rdf:nodeID="N119b51dab17d4b3fa267288f564c17e0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N32658a03a0524679873908af7b9cef02">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
-    <rdf:rest rdf:nodeID="N512799256ad44f3980fbbbe4f054e7e2"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na11e2e8575e34d76b1b3c65e5aa95924">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Medellin"/>
-    <rdf:rest rdf:nodeID="N4c31bf62f51e4398b4c93a3f57d20caf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HipHopTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:comment>genre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na920648ffcc5417b974d14c6fb7b4762">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Nacd79cd4a9e14b6ca0aeefb152d19ab8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#NorthAmericanArtist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdfs:comment>CQ9: artis yang asalnya (via locatedIn transitif) di North America</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="N11eda8c8d91c464ea3ccb5a8fe8b9cf5"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#CalmTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>defined: energy &lt; 0.40</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="N4a42b926479145f0837cb33494c9b579"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf9d00cb09a554645959c7baa5343b118">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#EDMHits"/>
-    <rdf:rest rdf:nodeID="Nebed18e05fb24ab299b76eb9c3faa665"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na28a5fcc9ef14ef49241ba95e97a923b">
-    <rdf:first rdf:nodeID="N46e35df89a454494ac2d4b213304697b"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nba43afc9dccf4235a5d7ba2f11109c52">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdf:rest rdf:nodeID="N28f87db15ff8480c83819b8bdbd4c7b1"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N81e61e08d1ed4130be1485fd0917627b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty"/>
-    <rdf:rest rdf:nodeID="Ncdfb22c1ff534e5682094db339610444"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N69b09c058835461d852db7266744aabf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#locatedIn"/>
-    <owl:hasValue rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N65574792cf6141edbf31de8dbc99309a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam"/>
-    <rdf:rest rdf:nodeID="N051382007d124b13abc89be843a7ad28"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nae2fa156c39346f5878fd78ff131a240">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#YesIndeed"/>
-    <rdf:rest rdf:nodeID="N0c14075bab4148a08b0472719b91b92c"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#PopTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:comment>genre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N501bd47b30f147168d58f1fdf338933c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Summer"/>
-    <rdf:rest rdf:nodeID="N889f32fe17f34ff4b0779e96b20726c9"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nebed18e05fb24ab299b76eb9c3faa665">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#MeditativeVibes"/>
-    <rdf:rest rdf:nodeID="Na6c92b8a636048eab32a29db6cc6fe68"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne8b05b95e76645d1a5da2cd7c5d6557a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
-    <rdf:rest rdf:nodeID="N027b216de9944dc8a8be77172e4e2b7b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N11cc9f89906049d3b1dbae292c1a5ebf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#INEVERLIKEDYOUAlbum"/>
-    <rdf:rest rdf:nodeID="Nfe21f55c824c4ddf906dc7f1661a4389"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientExceptionTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment>CQ7: lagu ambient yang melanggar default tenang (energy &gt;= 0.40). OWL tidak punya default, jadi pengecualian ditulis eksplisit</rdfs:comment>
-    <owl:equivalentClass rdf:nodeID="N4bcf076560844b938e6f2177672f9ced"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N97ae2a937cb444e7ac23ed3255f164ea">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N25b20fd5625647a88dcb11302db90773"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc8b4a4eb5ced45789d08da508a422a7d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lavern"/>
-    <rdf:rest rdf:nodeID="N49279f68990441f9af50829cd16861c0"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfd1fe7017c4e406ab1304a02ab0a4040">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Toronto"/>
-    <rdf:rest rdf:nodeID="N132b11b117e44bb9bcc22d70885bfeee"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nacd79cd4a9e14b6ca0aeefb152d19ab8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
-    <rdf:rest rdf:nodeID="N5725b486a7894f949c2fdca0042583d5"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nce6ff3a58aaf4ce0b157c634e7ae9171">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.40</xsd:minInclusive>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N191287a4e1614e6d9224ac09d489b3df">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameForAlbum"/>
-    <rdf:rest rdf:nodeID="N648ea0a2b37646e9beb4ce81d610d832"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N30c0a8c6796e452585bd5b4a3ca028cf">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#TechnoBunker"/>
-    <rdf:rest rdf:nodeID="N81e61e08d1ed4130be1485fd0917627b"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ReggaetonTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#LatinTrack"/>
-    <rdfs:comment>subgenre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4a1a48fdb2c24af3abdee69bc2475732">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#Detroit"/>
-    <rdf:rest rdf:nodeID="Na11e2e8575e34d76b1b3c65e5aa95924"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbbefd27d80d94aa88b4d0bdae88ae5c4">
-    <rdf:first rdf:resource="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum"/>
-    <rdf:rest rdf:nodeID="Nab8dbb443d334810841314d1e3aa425b"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LatinTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
-    <rdfs:comment>genre</rdfs:comment>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd47cc1d062f044a98dafcee1c77b325f">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</xsd:minInclusive>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N71ef36de0c1b4094b6c2cef35e234069">
-    <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.40</xsd:maxExclusive>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5f36e2e852bd4562b2d842a22930435d">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.70</xsd:minInclusive>
-  </rdf:Description>
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/rsbp/spotify#"
+     xml:base="http://www.semanticweb.org/rsbp/spotify"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/rsbp/spotify"/>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#albumBy">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#collaboratedWith">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#containsTrack">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#inPlaylist"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#inAlbum">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#inPlaylist">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#locatedIn">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#originFrom">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#performedBy">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#performs"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#performs">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:ObjectProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#acousticness">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#albumName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#artistName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#danceability">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#energy">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#instrumentalness">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#placeName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#playlistGenre">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#playlistName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#playlistSubgenre">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#releaseDate">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#tempo">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#trackName">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/rsbp/spotify#trackPopularity">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#AfroHouseTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HouseTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Album">
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#AlternativeRockTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#RockTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientExceptionTrack">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientTrack"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#energy"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.40</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Artist">
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#CalmTrack">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Track"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#energy"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:maxExclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.40</xsd:maxExclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#City">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#CollaborationTrack">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Track"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#performedBy"/>
+                        <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+                        <owl:onClass rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Continent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Country">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Place"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#DanceableTrack">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Track"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#danceability"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.70</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#DeepHouseTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HouseTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#DrillTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HipHopTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#EuropeanArtist">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#originFrom"/>
+                        <owl:someValuesFrom>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#locatedIn"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
+                            </owl:Restriction>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Group">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#HipHopTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#HitTrack">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Track"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#trackPopularity"/>
+                        <owl:someValuesFrom>
+                            <rdfs:Datatype>
+                                <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+                                <owl:withRestrictions rdf:parseType="Collection">
+                                    <rdf:Description>
+                                        <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">80</xsd:minInclusive>
+                                    </rdf:Description>
+                                </owl:withRestrictions>
+                            </rdfs:Datatype>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#HouseTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#LatinTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#NonNorthAmericanArtist">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+                    <owl:Class>
+                        <owl:complementOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmericanArtist"/>
+                    </owl:Class>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#NorthAmericanArtist">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#originFrom"/>
+                        <owl:someValuesFrom>
+                            <owl:Restriction>
+                                <owl:onProperty rdf:resource="http://www.semanticweb.org/rsbp/spotify#locatedIn"/>
+                                <owl:hasValue rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
+                            </owl:Restriction>
+                        </owl:someValuesFrom>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Place">
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Playlist">
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#PopTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#ReggaetonTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#LatinTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#RockTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Track"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#SoloArtist">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#TechnoTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#Track">
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#TrapTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HipHopTrack"/>
+    </owl:Class>
+
+    <owl:Class rdf:about="http://www.semanticweb.org/rsbp/spotify#TropicalHouseTrack">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/rsbp/spotify#HouseTrack"/>
+    </owl:Class>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Africa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
+        <placeName>Africa</placeName>
+        <rdfs:label>Africa</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#AfroLatinParty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>latin</playlistGenre>
+        <playlistName>Afro-Latin Party</playlistName>
+        <playlistSubgenre>afro-latin</playlistSubgenre>
+        <rdfs:label>Afro-Latin Party</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientChill">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>ambient</playlistGenre>
+        <playlistName>Ambient Chill</playlistName>
+        <playlistSubgenre>chill</playlistSubgenre>
+        <rdfs:label>Ambient Chill</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Atlanta">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
+        <placeName>Atlanta</placeName>
+        <rdfs:label>Atlanta</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Barbados">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
+        <placeName>Barbados</placeName>
+        <rdfs:label>Barbados</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#BillieEilish">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#LosAngeles"/>
+        <artistName>Billie Eilish</artistName>
+        <rdfs:label>Billie Eilish</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#BirdsOfAFeather">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.2</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.747</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.507</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0608</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-17T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">104.978</tempo>
+        <trackName>BIRDS OF A FEATHER</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">97</trackPopularity>
+        <rdfs:label>BIRDS OF A FEATHER</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Blessd">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#DFZM"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <artistName>Blessd</artistName>
+        <rdfs:label>Blessd</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#CalvinHarris">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Dumfries"/>
+        <artistName>Calvin Harris</artistName>
+        <rdfs:label>Calvin Harris</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Canada">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
+        <placeName>Canada</placeName>
+        <rdfs:label>Canada</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Colombia">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#SouthAmerica"/>
+        <placeName>Colombia</placeName>
+        <rdfs:label>Colombia</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ConAltura">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#ConAlturaAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElGuincho"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.39</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.882</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.689</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.00325</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-03-28T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">97.963</tempo>
+        <trackName>Con Altura</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">69</trackPopularity>
+        <rdfs:label>Con Altura</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ConAlturaAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+        <albumName>Con Altura</albumName>
+        <rdfs:label>Con Altura</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#DFZM">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <artistName>DFZM</artistName>
+        <rdfs:label>DFZM</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#DeepHouseRelax">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>electronic</playlistGenre>
+        <playlistName>Deep House Relax</playlistName>
+        <playlistSubgenre>deep house</playlistSubgenre>
+        <rdfs:label>Deep House Relax</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Detroit">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
+        <placeName>Detroit</placeName>
+        <rdfs:label>Detroit</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Drake">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Toronto"/>
+        <artistName>Drake</artistName>
+        <rdfs:label>Drake</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Dumfries">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedKingdom"/>
+        <placeName>Dumfries</placeName>
+        <rdfs:label>Dumfries</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#EDMHits">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>electronic</playlistGenre>
+        <playlistName>EDM Hits</playlistName>
+        <playlistSubgenre>modern</playlistSubgenre>
+        <rdfs:label>EDM Hits</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ElGuincho">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+        <artistName>El Guincho</artistName>
+        <rdfs:label>El Guincho</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Eminem">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Detroit"/>
+        <artistName>Eminem</artistName>
+        <rdfs:label>Eminem</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Europe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
+        <placeName>Europe</placeName>
+        <rdfs:label>Europe</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Feid">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <artistName>Feid</artistName>
+        <rdfs:label>Feid</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Future">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Atlanta"/>
+        <artistName>Future</artistName>
+        <rdfs:label>Future</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
+        <albumName>HIT ME HARD AND SOFT</albumName>
+        <rdfs:label>HIT ME HARD AND SOFT</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#HarderThanEverAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
+        <albumName>Harder Than Ever</albumName>
+        <rdfs:label>Harder Than Ever</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#HighestInTheRoomRemix">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TrapTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#JACKBOYSAlbum"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0567</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.559</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.491</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2019-12-27T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">153.131</tempo>
+        <trackName>HIGHEST IN THE ROOM (feat. ROSALÍA &amp; Lil Baby) - REMIX</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">61</trackPopularity>
+        <rdfs:label>HIGHEST IN THE ROOM (feat. ROSALÍA &amp; Lil Baby) - REMIX</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#HoldMe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#DeepHouseTrack"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TropicalHouseTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HoldMeAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#DeepHouseRelax"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TropicalHouse"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lavern"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.586</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.762</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.942</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.764</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2023-03-31T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120.0</tempo>
+        <trackName>Hold Me</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</trackPopularity>
+        <rdfs:label>Hold Me</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#HoldMeAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lavern"/>
+        <albumName>Hold Me</albumName>
+        <rdfs:label>Hold Me</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Houston">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
+        <placeName>Houston</placeName>
+        <rdfs:label>Houston</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#INEVERLIKEDYOUAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
+        <albumName>I NEVER LIKED YOU</albumName>
+        <rdfs:label>I NEVER LIKED YOU</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#JACKBOYSAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
+        <albumName>JACKBOYS</albumName>
+        <rdfs:label>JACKBOYS</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#JBalvin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Medellin"/>
+        <artistName>J Balvin</artistName>
+        <rdfs:label>J Balvin</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#KAROLG">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Medellin"/>
+        <artistName>KAROL G</artistName>
+        <rdfs:label>KAROL G</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Lagos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Nigeria"/>
+        <placeName>Lagos</placeName>
+        <rdfs:label>Lagos</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Lavern">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <artistName>Lavern</artistName>
+        <rdfs:label>Lavern</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#LilBaby">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Atlanta"/>
+        <artistName>Lil Baby</artistName>
+        <rdfs:label>Lil Baby</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#LosAngeles">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
+        <placeName>Los Angeles</placeName>
+        <rdfs:label>Los Angeles</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#LoveTheWayYouLie">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#HipHopTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#RecoveryAlbum"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Eminem"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.241</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.749</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.925</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2010-06-18T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">86.989</tempo>
+        <trackName>Love The Way You Lie</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">83</trackPopularity>
+        <rdfs:label>Love The Way You Lie</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Maluma">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <artistName>Maluma</artistName>
+        <rdfs:label>Maluma</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Medellin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Colombia"/>
+        <placeName>Medellín</placeName>
+        <rdfs:label>Medellín</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#MeditativeVibes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>ambient</playlistGenre>
+        <playlistName>Meditative Vibes</playlistName>
+        <playlistSubgenre>meditative</playlistSubgenre>
+        <rdfs:label>Meditative Vibes</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#MotionAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
+        <albumName>Motion</albumName>
+        <rdfs:label>Motion</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Nigeria">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Africa"/>
+        <placeName>Nigeria</placeName>
+        <rdfs:label>Nigeria</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#NorthAmerica">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
+        <placeName>North America</placeName>
+        <rdfs:label>North America</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <artistName>Ovy On The Drums</artistName>
+        <rdfs:label>Ovy On The Drums</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Plus57">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#Plus57Album"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Blessd"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#DFZM"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Feid"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.221</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.848</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.712</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-11-08T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">91.98</tempo>
+        <trackName>+57</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">84</trackPopularity>
+        <rdfs:label>+57</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Plus57Album">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+        <albumName>+57</albumName>
+        <rdfs:label>+57</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ROSALIA">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <collaboratedWith rdf:resource="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#SantEsteveSesrovires"/>
+        <artistName>ROSALÍA</artistName>
+        <rdfs:label>ROSALÍA</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#RecoveryAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Eminem"/>
+        <albumName>Recovery</albumName>
+        <rdfs:label>Recovery</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>latin</playlistGenre>
+        <playlistName>Reggaeton Hits</playlistName>
+        <playlistSubgenre>reggaeton</playlistSubgenre>
+        <rdfs:label>Reggaeton Hits</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Rihanna">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Barbados"/>
+        <artistName>Rihanna</artistName>
+        <rdfs:label>Rihanna</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#RyanCastro">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <artistName>Ryan Castro</artistName>
+        <rdfs:label>Ryan Castro</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#SantEsteveSesrovires">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Spain"/>
+        <placeName>Sant Esteve Sesrovires</placeName>
+        <rdfs:label>Sant Esteve Sesrovires</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+        <artistName>Somnum Magnam</artistName>
+        <rdfs:label>Somnum Magnam</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#SouthAmerica">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Continent"/>
+        <placeName>South America</placeName>
+        <rdfs:label>South America</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Spain">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
+        <placeName>Spain</placeName>
+        <rdfs:label>Spain</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Summer">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TechnoTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#MotionAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#EDMHits"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TechnoBunker"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0211</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.596</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.856</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0178</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2014-10-31T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">127.949</tempo>
+        <trackName>Summer</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">81</trackPopularity>
+        <rdfs:label>Summer</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#TechnoBunker">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>electronic</playlistGenre>
+        <playlistName>Techno Bunker</playlistName>
+        <playlistSubgenre>techno</playlistSubgenre>
+        <rdfs:label>Techno Bunker</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Tems">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Lagos"/>
+        <artistName>Tems</artistName>
+        <rdfs:label>Tems</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameFor">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#ElectronicTrack"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameForAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#EDMHits"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.199</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.631</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.927</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.119</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2016-04-29T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">123.962</tempo>
+        <trackName>This Is What You Came For</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">77</trackPopularity>
+        <rdfs:label>This Is What You Came For</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameForAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
+        <albumName>This Is What You Came For</albumName>
+        <rdfs:label>This Is What You Came For</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>pop</playlistGenre>
+        <playlistName>Throwback Party</playlistName>
+        <playlistSubgenre>throwback</playlistSubgenre>
+        <rdfs:label>Throwback Party</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>pop</playlistGenre>
+        <playlistName>Today&apos;s Top Hits</playlistName>
+        <playlistSubgenre>mainstream</playlistSubgenre>
+        <rdfs:label>Today&apos;s Top Hits</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Toronto">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#City"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Canada"/>
+        <placeName>Toronto</placeName>
+        <rdfs:label>Toronto</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Touches">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#TouchesAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientChill"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.977</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.138</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.00161</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.971</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-01-19T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">140.997</tempo>
+        <trackName>Touches</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">72</trackPopularity>
+        <rdfs:label>Touches</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#TouchesAlbum">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Album"/>
+        <albumBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam"/>
+        <albumName>Touches</albumName>
+        <rdfs:label>Touches</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Trap">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>hip-hop</playlistGenre>
+        <playlistName>Trap</playlistName>
+        <playlistSubgenre>trap</playlistSubgenre>
+        <rdfs:label>Trap</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#TravisScott">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#SoloArtist"/>
+        <originFrom rdf:resource="http://www.semanticweb.org/rsbp/spotify#Houston"/>
+        <artistName>Travis Scott</artistName>
+        <rdfs:label>Travis Scott</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#TropicalHouse">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+        <playlistGenre>electronic</playlistGenre>
+        <playlistName>Tropical House</playlistName>
+        <playlistSubgenre>tropical</playlistSubgenre>
+        <rdfs:label>Tropical House</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#UnitedKingdom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#Europe"/>
+        <placeName>United Kingdom</placeName>
+        <rdfs:label>United Kingdom</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#UnitedStates">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        <locatedIn rdf:resource="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
+        <placeName>United States</placeName>
+        <rdfs:label>United States</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#WaitForU">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#AmbientTrack"/>
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#LatinTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#INEVERLIKEDYOUAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#AfroLatinParty"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#MeditativeVibes"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Drake"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Future"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Tems"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.314</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.463</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.642</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2022-04-29T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">83.389</tempo>
+        <trackName>WAIT FOR U (feat. Drake &amp; Tems)</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">82</trackPopularity>
+        <rdfs:label>WAIT FOR U (feat. Drake &amp; Tems)</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#Wildflower">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#PopTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.612</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.467</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.247</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.000271</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-05-17T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">148.101</tempo>
+        <trackName>WILDFLOWER</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">93</trackPopularity>
+        <rdfs:label>WILDFLOWER</rdfs:label>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/rsbp/spotify#YesIndeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/rsbp/spotify#TrapTrack"/>
+        <inAlbum rdf:resource="http://www.semanticweb.org/rsbp/spotify#HarderThanEverAlbum"/>
+        <inPlaylist rdf:resource="http://www.semanticweb.org/rsbp/spotify#Trap"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#Drake"/>
+        <performedBy rdf:resource="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
+        <acousticness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0355</acousticness>
+        <danceability rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.963</danceability>
+        <energy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.346</energy>
+        <instrumentalness rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">0.0</instrumentalness>
+        <releaseDate rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2018-05-18T00:00:00</releaseDate>
+        <tempo rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">119.957</tempo>
+        <trackName>Yes Indeed</trackName>
+        <trackPopularity rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">75</trackPopularity>
+        <rdfs:label>Yes Indeed</rdfs:label>
+    </owl:NamedIndividual>
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Album"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Artist"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Place"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Playlist"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Track"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#City"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Continent"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Country"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDifferent"/>
+        <owl:distinctMembers rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Africa"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AfroLatinParty"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#AmbientChill"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Atlanta"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Barbados"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#BillieEilish"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#BirdsOfAFeather"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Blessd"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#CalvinHarris"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Canada"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Colombia"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ConAltura"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ConAlturaAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DFZM"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#DeepHouseRelax"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Detroit"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Drake"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Dumfries"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#EDMHits"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ElGuincho"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Eminem"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Europe"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Feid"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Future"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HITMEHARDANDSOFTAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HarderThanEverAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HighestInTheRoomRemix"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HoldMe"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#HoldMeAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Houston"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#INEVERLIKEDYOUAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#JACKBOYSAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#JBalvin"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#KAROLG"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Lagos"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Lavern"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LilBaby"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LosAngeles"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#LoveTheWayYouLie"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Maluma"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Medellin"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#MeditativeVibes"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#MotionAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Nigeria"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#NorthAmerica"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#OvyOnTheDrums"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Plus57"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Plus57Album"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ROSALIA"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#RecoveryAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ReggaetonHits"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Rihanna"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#RyanCastro"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SantEsteveSesrovires"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SomnumMagnam"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#SouthAmerica"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Spain"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Summer"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TechnoBunker"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Tems"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameFor"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ThisIsWhatYouCameForAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#ThrowbackParty"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TodaysTopHits"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Toronto"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Touches"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TouchesAlbum"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Trap"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TravisScott"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#TropicalHouse"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#UnitedKingdom"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#UnitedStates"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#WaitForU"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#Wildflower"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/rsbp/spotify#YesIndeed"/>
+        </owl:distinctMembers>
+    </rdf:Description>
 </rdf:RDF>
+
