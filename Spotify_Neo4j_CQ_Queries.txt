@@ -1,0 +1,70 @@
+// CQ1 (Fakta) Siapa artis "This Is What You Came For", serta album dan playlist-nya?
+MATCH (t:Individual {name: 'ThisIsWhatYouCameFor'})-[:PERFORMED_BY]->(a:Individual)
+OPTIONAL MATCH (t)-[:IN_ALBUM]->(al:Individual)
+OPTIONAL MATCH (t)-[:IN_PLAYLIST]->(p:Individual)
+RETURN collect(DISTINCT a.artistName) AS artis, al.albumName AS album,
+       collect(DISTINCT p.playlistName) AS playlist;
+
+// CQ2 (Fakta) Lagu di "Today's Top Hits" dengan danceability >= 0.70, urut dari terpopuler?
+MATCH (t:Individual)-[:IN_PLAYLIST]->(:Individual {name: 'TodaysTopHits'})
+WHERE t.danceability >= 0.70
+RETURN t.trackName AS lagu, t.danceability AS danceability, t.trackPopularity AS popularitas
+ORDER BY popularitas DESC;
+
+// CQ3 (Inferensi: inheritance) Lagu Electronic, termasuk semua subgenrenya?
+MATCH (t:Individual)-[:INSTANCE_OF]->(c:Class)-[:IS_A*0..]->(:Class {name: 'ElectronicTrack'})
+RETURN DISTINCT t.trackName AS lagu, c.name AS lewatClass
+ORDER BY lagu;
+
+// CQ4 (Inferensi: transitivity) Lagu yang dibawakan artis asal Eropa?
+MATCH (t:Individual)-[:PERFORMED_BY]->(a:Individual)-[:ORIGIN_FROM]->(asal:Individual)
+      -[:LOCATED_IN*0..]->(:Individual {name: 'Europe'})
+RETURN DISTINCT t.trackName AS lagu, a.artistName AS artis, asal.placeName AS asal
+ORDER BY lagu;
+
+// CQ5 (Inferensi: defined class) Lagu kolaborasi (>= 2 artis) yang juga hit (>= 80)?
+MATCH (t:Individual)-[:PERFORMED_BY]->(a:Individual)
+WITH t, count(DISTINCT a) AS jumlahArtis
+MATCH (hit:Class {name: 'HitTrack'})
+MATCH (kol:Class {name: 'CollaborationTrack'})
+WITH t, jumlahArtis, hit, kol
+WHERE jumlahArtis >= kol.minArtists AND t.trackPopularity >= hit.minPopularity
+RETURN t.trackName AS lagu, t.trackPopularity AS popularitas, jumlahArtis
+ORDER BY popularitas DESC;
+
+// CQ6 (Inferensi: symmetric) Dengan siapa saja Rihanna pernah berkolaborasi?
+MATCH (:Individual {name: 'Rihanna'})-[:COLLABORATED_WITH]-(x:Individual)
+RETURN DISTINCT x.artistName AS kolaborator
+ORDER BY kolaborator;
+
+// CQ7 (Default & exception) Lagu ambient mana yang menjadi pengecualian dari default "tenang"?
+MATCH (t:Individual)-[:INSTANCE_OF]->(:Class)-[:IS_A*0..]->(g:Class)
+WHERE g.defaultMood IS NOT NULL
+RETURN t.trackName AS lagu, t.energy AS energy, g.defaultMood AS moodDefault,
+       CASE WHEN t.energy >= g.defaultMaxEnergy THEN 'PENGECUALIAN' ELSE 'sesuai default' END AS status
+ORDER BY energy DESC;
+
+// CQ8 (Exception: multi-genre) Lagu yang tercatat di lebih dari satu genre utama?
+MATCH (t:Individual)-[:INSTANCE_OF]->(:Class)-[:IS_A*0..]->(g:Class {kind: 'genre'})
+WITH t, collect(DISTINCT g.name) AS genre
+WHERE size(genre) > 1
+RETURN t.trackName AS lagu, genre
+ORDER BY lagu;
+
+// CQ9 (Info tidak lengkap) Artis yang bukan dari Amerika Utara, termasuk yang asalnya belum diketahui?
+MATCH (a:Individual)-[:INSTANCE_OF]->(:Class)-[:IS_A*0..]->(:Class {name: 'Artist'})
+OPTIONAL MATCH (a)-[:ORIGIN_FROM]->(asal:Individual)-[:LOCATED_IN*0..]->(benua:Individual)
+               -[:INSTANCE_OF]->(:Class {name: 'Continent'})
+WITH a, asal, benua
+WHERE benua IS NULL OR benua.name <> 'NorthAmerica'
+RETURN a.artistName AS artis, asal.placeName AS asal, benua.placeName AS benua,
+       CASE WHEN asal IS NULL THEN 'ASAL TIDAK DIKETAHUI' ELSE 'diketahui bukan Amerika Utara' END AS status
+ORDER BY status, artis;
+
+// CQ10 (Inferensi: jalur) Jalur kolaborasi terpendek dari KAROL G ke Drake?
+MATCH p = shortestPath((a:Individual {name: 'KAROLG'})-[:COLLABORATED_WITH*..10]-(b:Individual {name: 'Drake'}))
+RETURN [n IN nodes(p) | n.artistName] AS jalur, length(p) AS hop;
+
+// CQ10 versi lengkap: jalur lewat lagu yang dibawakan bersama (artis - lagu - artis ...)
+MATCH p = shortestPath((a:Individual {name: 'KAROLG'})-[:PERFORMED_BY*..20]-(b:Individual {name: 'Drake'}))
+RETURN [n IN nodes(p) | coalesce(n.artistName, n.trackName)] AS jalur, length(p) / 2 AS hopArtis;
